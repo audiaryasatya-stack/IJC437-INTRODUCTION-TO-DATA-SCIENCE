@@ -1,0 +1,10 @@
+,0
+"same hour, previous week",0.3592885408512737
+"same hour, previous day",0.246549569787929
+weekend (0/1),0.08221189071279014
+hour (cos),0.05120660709353839
+temperature (°C),0.019757796575373347
+hour (sin),0.01574858934467521
+previous night base load,0.00934798826454421
+day-of-week position,0.00782154696862154
+mean of previous 24 h,-0.00613618478791795

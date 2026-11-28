@@ -1,0 +1,16 @@
+segment,model,n,MAE_kW,RMSE_kW,MAPE_pct,R2
+Whole test set,Naive 24 h (persistence),2460,0.51,0.976,15.49,0.533
+Whole test set,Seasonal naive 168 h,2460,0.511,0.906,16.58,0.598
+Whole test set,Ridge regression,2460,0.507,0.719,18.0,0.746
+Whole test set,Random Forest,2460,0.61,0.812,24.15,0.676
+Whole test set,Gradient Boosting (HGB),2460,0.609,0.824,23.39,0.667
+Test before break,Naive 24 h (persistence),960,0.508,0.99,11.74,0.403
+Test before break,Seasonal naive 168 h,960,0.35,0.565,8.02,0.805
+Test before break,Ridge regression,960,0.367,0.521,9.04,0.835
+Test before break,Random Forest,960,0.263,0.43,5.92,0.887
+Test before break,Gradient Boosting (HGB),960,0.298,0.485,6.66,0.857
+Test after break,Naive 24 h (persistence),1500,0.511,0.967,17.89,0.448
+Test after break,Seasonal naive 168 h,1500,0.613,1.068,22.06,0.326
+Test after break,Ridge regression,1500,0.596,0.821,23.74,0.602
+Test after break,Random Forest,1500,0.831,0.982,35.82,0.431
+Test after break,Gradient Boosting (HGB),1500,0.809,0.982,34.09,0.431

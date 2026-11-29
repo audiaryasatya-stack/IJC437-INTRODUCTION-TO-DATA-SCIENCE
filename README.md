@@ -29,4 +29,4 @@ python code/module3_analysis.py
 All figures and `results/module3/results.json` are produced in about two minutes (random seed 42).
 
 ## Video walkthrough
-[link]
+https://drive.google.com/drive/folders/197hxC2XkIDLu3cYWETnQLCciWsjCBrUc?usp=sharing
